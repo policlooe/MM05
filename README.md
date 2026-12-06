@@ -150,16 +150,5 @@ railway up
 
 MIT
 
-## 👥 Команда
-
-Разработано с использованием AI-агентов:
-- Product Manager
-- Frontend Developer
-- Backend Architect
-- Accessibility Auditor
-- Data Engineer
-
----
-
 **Версия:** 1.0.0  
 **Статус:** ✅ Production Ready
